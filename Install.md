@@ -3,11 +3,14 @@
 Receiptionist is written in Python using the Flask framework.
 
 ## Install Prerequisites
-1. Python 3
+### Python 3
 You may need to install Python3 and pip
+
 `apt install python3 python3-pip`
+
 Your distribution may vary
-2. sqlite3
+
+### sqlite3
 `apt install sqlite3`
 
 ## Clone this repo
