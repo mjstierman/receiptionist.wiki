@@ -7,7 +7,7 @@ Receiptionist is written in Python using the Flask framework.
 ### Docker
 You will need to have ![Docker](https://docs.docker.com/engine/install/) installed on your machine.
 
-### Install Steps
+## Install Steps
 1. Clone this repo: `git clone https://github.com/mjstierman/receiptionist.git`
 2. Then change into the repo directory: `cd receiptionist`
 3. Create the Docker image: `docker build . -t receiptionist`
